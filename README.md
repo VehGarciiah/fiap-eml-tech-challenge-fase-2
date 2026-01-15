@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tech Challenge – Pipeline Batch Bovespa
 
 ## Descrição do Projeto
@@ -125,3 +126,7 @@ Saída esperada:
 
 upload: data/b3_2026-01-15.parquet to
 s3://techchallenge-fase2/raw/ibovespa/ingestion_date=2026-01-15/b3_2026-01-15.parquet
+=======
+# fiap-eml-tech-challenge-fase-2
+Fase-2 fiapa
+>>>>>>> e75ace7265f49b00ba7a719cd5e0dcccd884c2e3
